@@ -4,3 +4,4 @@ out/
 target/
 .vscode/
 data/planner_save.txt
+reports/
