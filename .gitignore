@@ -1,0 +1,6 @@
+﻿*.class
+bin/
+out/
+target/
+.vscode/
+data/planner_save.txt
