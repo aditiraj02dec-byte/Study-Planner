@@ -17,11 +17,9 @@ public class MainFrame extends JFrame {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
         JTabbedPane tabs = new JTabbedPane();
-        tabs.addTab("Subjects & Tasks", createPlaceholderPanel("Subjects & Tasks Tab (Step 2)"));
-        tabs.addTab("Today's Plan", createPlaceholderPanel("Today's Plan Tab (Step 3)"));
-        tabs.addTab("Syllabus & Marks", createPlaceholderPanel("Syllabus & Marks Tab (Step 4)"));
-        tabs.addTab("Reports", createPlaceholderPanel("Reports & Export Tab (Step 5)"));
-
+        tabs.addTab("Subjects & Tasks", new SubjectsTasksPanel());
+        tabs.addTab("Today's Plan", new TodayPlanPanel());        tabs.addTab("Syllabus & Marks", createPlaceholderPanel("Syllabus & Marks Tab (Step 4)"));
+        tabs.addTab("Reports", new ReportsPanel());
         add(tabs, BorderLayout.CENTER);
     }
 
